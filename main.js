@@ -5,7 +5,7 @@ const EN = {
   navAbout: 'About',
   navContact: 'Contact',
   hello: "Hi, I'm",
-  role: 'Junior Full-Stack Developer',
+  role: 'Software Engineer · Junior Full-Stack Developer',
   pitch: 'I build complete web applications that solve real problems for small businesses, from the database and the API to the screen the customer uses.',
   ctaProjects: 'See projects',
   ctaContact: 'Contact me',
@@ -52,10 +52,11 @@ const EN = {
   aiTools: 'AI coding tools',
 
   aboutTitle: 'About me',
+  about0: 'I am a software engineering graduate from Universidad Abierta para Adultos (UAPA).',
   about1: 'I started programming in C++ to solve a concrete problem: working out grade averages for a school. Since then I have focused on the same thing: software people actually use in their business, like beauty salons, shops and lottery outlets.',
   about2: 'I like to understand the problem before writing code, to write automated tests and to keep everything documented. I am looking for my first junior developer role on a remote team where I can learn and contribute from day one.',
   langsTitle: 'Languages:',
-  langs: 'Spanish (native) · English',
+  langs: 'Spanish (native) · English (basic, currently studying at INCAPRE)',
 
   contactTitle: "Let's talk",
   contactText: "Have an opening or a project? Write to me and I'll reply within 24 hours.",
