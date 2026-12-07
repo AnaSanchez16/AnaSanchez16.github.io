@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ana Sánchez · Desarrolladora Full-Stack Junior</title>
+  <meta name="description" content="Portafolio de Ana Sánchez, desarrolladora full-stack junior: Python, Flask, FastAPI, React y Kotlin. Disponible para trabajo remoto.">
+  <meta property="og:title" content="Ana Sánchez · Junior Full-Stack Developer">
+  <meta property="og:description" content="Python · Flask · FastAPI · React · Kotlin. Open to remote work.">
+  <meta property="og:image" content="img/salones.webp">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%235b4bff%22/><text x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Segoe UI,Arial%22 font-weight=%22700%22>AS</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#inicio">Ana Sánchez</a>
+    <nav>
+      <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+      <a href="#habilidades" data-i18n="navSkills">Habilidades</a>
+      <a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a>
+      <a href="#contacto" data-i18n="navContact">Contacto</a>
+    </nav>
+    <button id="lang" class="lang" type="button" aria-label="Change language">EN</button>
+  </header>
+
+  <main>
+    <!-- ============ PRESENTACIÓN ============ -->
+    <section id="inicio" class="hero">
+      <p class="hello" data-i18n="hello">Hola, soy</p>
+      <h1>Ana Sánchez</h1>
+      <p class="role" data-i18n="role">Desarrolladora Full-Stack Junior</p>
+      <p class="pitch" data-i18n="pitch">Construyo aplicaciones web completas que resuelven problemas reales de negocios pequeños: desde la base de datos y la API hasta la pantalla que usa el cliente.</p>
+      <p class="tags">
+        <span>Python</span><span>Flask</span><span>FastAPI</span><span>React</span><span>JavaScript</span><span>SQL</span><span>Kotlin</span>
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#proyectos" data-i18n="ctaProjects">Ver proyectos</a>
+        <a class="btn" href="#contacto" data-i18n="ctaContact">Contactarme</a>
+      </div>
+      <p class="available"><span class="dot"></span><span data-i18n="available">Disponible para trabajo remoto · República Dominicana (UTC−4)</span></p>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section id="proyectos">
+      <h2 data-i18n="projectsTitle">Proyectos</h2>
+      <p class="section-intro" data-i18n="projectsIntro">Apps completas, con pruebas automáticas y documentación en español e inglés.</p>
+
+      <article class="project">
+        <img src="img/salones.webp" alt="" width="960" height="600" loading="lazy">
+        <div class="body">
+          <h3 data-i18n="p1Title">Salones · fidelización para salones de belleza</h3>
+          <p data-i18n="p1Text">App multi-salón: las clientas se registran con un QR, reciben cupones y una tarjeta de sellos digital, y el salón ve cada día a quién escribirle por WhatsApp (recordatorios, cumpleaños y premios) sin pagar por mensaje.</p>
+          <ul class="points">
+            <li data-i18n="p1a">Roles (admin, dueña, recepción), CSRF y bloqueo por intentos fallidos</li>
+            <li data-i18n="p1b">Migraciones de la base de datos con respaldo automático</li>
+            <li data-i18n="p1c">83 pruebas automáticas con pytest</li>
+          </ul>
+          <p class="chips"><span>Python</span><span>Flask</span><span>SQLite</span><span>Jinja</span><span>pytest</span></p>
+          <p class="links"><a href="https://github.com/AnaSanchez16/salones" target="_blank" rel="noopener" data-i18n="code">Ver código →</a></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="img/notas.webp" alt="" width="960" height="570" loading="lazy">
+        <div class="body">
+          <h3 data-i18n="p2Title">Notas Escolares · CRUD con React y API REST</h3>
+          <p data-i18n="p2Text">Mi primer programa fue en C++, para sacar el promedio de notas de un colegio. Lo rehice como app web: estudiantes, materias y notas por período, con boletín, promedios y aprobados calculados al instante.</p>
+          <ul class="points">
+            <li data-i18n="p2a">API REST con validación y errores claros (400, 404, 409)</li>
+            <li data-i18n="p2b">Interfaz en React sin librerías extra, en español e inglés</li>
+            <li data-i18n="p2c">69 pruebas automáticas con pytest</li>
+          </ul>
+          <p class="chips"><span>React</span><span>Vite</span><span>Flask</span><span>REST</span><span>SQLite</span></p>
+          <p class="links"><a href="https://github.com/AnaSanchez16/notas-escolares" target="_blank" rel="noopener" data-i18n="code">Ver código →</a></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="img/facturacion.webp" alt="" width="960" height="600" loading="lazy">
+        <div class="body">
+          <h3 data-i18n="p3Title">Facturación e-CF · punto de venta con facturación electrónica</h3>
+          <p data-i18n="p3Text">Punto de venta e inventario para tiendas que emite comprobantes fiscales electrónicos de la DGII: genera el XML, lo firma digitalmente con el certificado de la empresa y lo envía a la DGII.</p>
+          <ul class="points">
+            <li data-i18n="p3a">Firma XMLDSig (RSA-SHA256) y código QR del comprobante</li>
+            <li data-i18n="p3b">Transacciones exclusivas para varias cajas a la vez</li>
+            <li data-i18n="p3c">Reportes de ventas, ganancias y exportación del formato 607</li>
+          </ul>
+          <p class="chips"><span>Python</span><span>Flask</span><span>XML</span><span>Cryptography</span><span>SQLite</span></p>
+          <p class="links"><a href="https://github.com/AnaSanchez16/facturacion" target="_blank" rel="noopener" data-i18n="code">Ver código →</a></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <img src="img/clipszom.webp" alt="" width="960" height="600" loading="lazy">
+        <div class="body">
+          <h3 data-i18n="p4Title">ClipsZom · clips automáticos con IA</h3>
+          <p data-i18n="p4Text">Programa de escritorio que convierte un directo o video largo en clips verticales con subtítulos. Encuentra los mejores momentos combinando picos de volumen, el chat en vivo y la transcripción, y usa IA para puntuarlos y ponerles título. Lo vendo con licencias.</p>
+          <ul class="points">
+            <li data-i18n="p4a">Transcripción con Whisper y edición con ffmpeg</li>
+            <li data-i18n="p4b">Instalador para Windows y sistema de licencias</li>
+          </ul>
+          <p class="chips"><span>Python</span><span>Whisper</span><span>ffmpeg</span><span data-i18n="aiApi">API de IA</span><span>PyInstaller</span></p>
+          <p class="links"><a href="https://anasanchez16.github.io/clipszom/" target="_blank" rel="noopener" data-i18n="site">Ver sitio →</a> <span class="muted" data-i18n="privateCode">(código privado: es un producto a la venta)</span></p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ HABILIDADES ============ -->
+    <section id="habilidades">
+      <h2 data-i18n="skillsTitle">Habilidades</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3 data-i18n="backend">Backend</h3>
+          <p>Python · Flask · FastAPI · <span data-i18n="restApis">APIs REST</span> · SQLite · SQL</p>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="frontend">Frontend</h3>
+          <p>React · JavaScript · HTML · CSS · <span data-i18n="responsive">diseño para celular</span></p>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="mobile">Móvil</h3>
+          <p>Kotlin · Jetpack Compose · <span data-i18n="btPrint">impresión Bluetooth</span></p>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="tools">Herramientas</h3>
+          <p>Git · GitHub · pytest · ESLint · ffmpeg · <span data-i18n="aiTools">herramientas de IA para programar</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="sobre-mi" class="about">
+      <h2 data-i18n="aboutTitle">Sobre mí</h2>
+      <p data-i18n="about1">Empecé programando en C++ para resolver un problema concreto: sacar el promedio de notas de un colegio. Desde entonces me enfoco en lo mismo: software que la gente usa de verdad en su negocio, como salones de belleza, tiendas y bancas.</p>
+      <p data-i18n="about2">Me gusta entender el problema antes de escribir código, hacer pruebas automáticas y dejar todo documentado. Busco mi primer puesto como desarrolladora junior en un equipo remoto donde pueda aprender y aportar desde el primer día.</p>
+      <p class="langs"><strong data-i18n="langsTitle">Idiomas:</strong> <span data-i18n="langs">Español (nativo) · Inglés</span></p>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="contact">
+      <h2 data-i18n="contactTitle">Hablemos</h2>
+      <p data-i18n="contactText">¿Tienes una vacante o un proyecto? Escríbeme y te respondo en menos de 24 horas.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:asanchezrosa18@gmail.com" data-i18n="emailMe">Escríbeme</a>
+        <a class="btn" href="https://www.linkedin.com/in/ing-ana-cristina-sanchez-rosa-791345216" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/AnaSanchez16" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ana Sánchez · <span data-i18n="footer">Hecho a mano con HTML, CSS y JavaScript</span></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
