@@ -19,6 +19,8 @@
 body { margin: 0; }
 a { color: var(--accent); }
 img { max-width: 100%; height: auto; display: block; }
+/* Enlaces que el iPhone agrega solo (direcciones, fechas): que no se vean ni se puedan tocar */
+a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; pointer-events: none; }
 
 /* ---------- barra superior ---------- */
 .top {
